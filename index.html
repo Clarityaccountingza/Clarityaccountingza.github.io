@@ -3,203 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Clarity Accounting & Business Solutions provides online bookkeeping, payroll, invoicing, reconciliations and business administration services across South Africa.">
+  <meta name="description" content="Clarity Accounting & Business Solutions provides online bookkeeping, payroll and business administration support throughout South Africa.">
   <title>Clarity Accounting & Business Solutions</title>
   <style>
-    :root {
-      --rose: #b87983;
-      --rose-dark: #8f5963;
-      --rose-light: #f7edef;
-      --cream: #fffaf8;
-      --ink: #403638;
-      --muted: #75696b;
-      --line: #eadadd;
-      --white: #ffffff;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--ink);
-      background: var(--cream);
-      line-height: 1.65;
-    }
-    a { color: inherit; }
-    .wrap { width: min(1100px, 92%); margin: auto; }
-    header {
-      background: rgba(255,250,248,.96);
-      border-bottom: 1px solid var(--line);
-      position: sticky; top: 0; z-index: 5;
-    }
-    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-    .mark {
-      width: 46px; height: 46px; border: 1px solid var(--rose);
-      border-radius: 50%; display: grid; place-items: center;
-      color: var(--rose-dark); font-family: Georgia, serif; font-size: 22px;
-      background: var(--rose-light);
-    }
-    .brand strong { display: block; font-family: Georgia, serif; font-size: 18px; line-height: 1.2; }
-    .brand small { color: var(--muted); letter-spacing: 1.4px; font-size: 9px; text-transform: uppercase; }
-    nav { display: flex; gap: 24px; align-items: center; }
-    nav a { text-decoration: none; color: var(--muted); font-size: 14px; }
-    nav a:hover { color: var(--rose-dark); }
-    .button {
-      display: inline-block; background: var(--rose-dark); color: white;
-      padding: 12px 21px; border-radius: 28px; text-decoration: none;
-      font-weight: 700; font-size: 14px; border: 1px solid var(--rose-dark);
-    }
-    .button:hover { background: #754650; }
-    .button.outline { background: transparent; color: var(--rose-dark); }
-    .hero { padding: 92px 0 86px; background: linear-gradient(120deg, #f8edef, #fffaf8 70%); }
-    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 55px; align-items: center; }
-    .eyebrow { color: var(--rose-dark); text-transform: uppercase; letter-spacing: 2.5px; font-size: 11px; font-weight: 700; }
-    h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; line-height: 1.18; }
-    h1 { font-size: clamp(38px, 5vw, 62px); margin: 16px 0 20px; }
-    h1 em { color: var(--rose-dark); font-style: normal; }
-    .hero p { max-width: 580px; color: var(--muted); font-size: 17px; margin-bottom: 28px; }
-    .hero-art {
-      min-height: 320px; border: 1px solid #e7cfd3; border-radius: 48% 48% 12px 12px;
-      background: radial-gradient(circle at 50% 35%, #fff 0 18%, transparent 19%),
-                  linear-gradient(145deg, #e9cbd0, #f8edef 55%, #d7aeb5);
-      display: grid; place-items: center; padding: 25px; text-align: center;
-      box-shadow: 0 18px 45px rgba(143,89,99,.10);
-    }
-    .hero-art div { border: 1px solid rgba(143,89,99,.55); padding: 28px 20px; color: #754650; width: 82%; background: rgba(255,250,248,.55); }
-    .hero-art b { display: block; font: 34px Georgia, serif; }
-    .hero-art span { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; }
-    section { padding: 78px 0; }
-    .section-head { max-width: 650px; margin: 0 auto 38px; text-align: center; }
-    .section-head h2 { font-size: clamp(30px, 4vw, 42px); margin: 10px 0 12px; }
-    .section-head p { color: var(--muted); margin: 0; }
-    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .service {
-      padding: 25px; background: white; border: 1px solid var(--line);
-      border-radius: 12px; min-height: 185px;
-    }
-    .service .num { color: var(--rose); font: 24px Georgia, serif; }
-    .service h3 { font-size: 22px; margin: 9px 0; }
-    .service p { color: var(--muted); font-size: 14px; margin: 0; }
-    .about { background: var(--rose-light); }
-    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: center; }
-    .about-card { background: white; border: 1px solid var(--line); padding: 35px; border-radius: 14px; }
-    .about-card .quote { font: 30px Georgia, serif; color: var(--rose-dark); }
-    .about h2 { font-size: 40px; margin: 10px 0 18px; }
-    .about p { color: var(--muted); }
-    .ticks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; padding: 0; list-style: none; }
-    .ticks li::before { content: "✓"; color: var(--rose-dark); font-weight: bold; margin-right: 9px; }
-    .cta { text-align: center; background: #f2e2e5; }
-    .cta h2 { font-size: 42px; margin: 10px 0; }
-    .cta p { color: var(--muted); max-width: 620px; margin: 0 auto 25px; }
-    .contact-details { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; margin: 26px auto; }
-    .contact-details a { display: inline-block; color: var(--rose-dark); background: white; border: 1px solid var(--line); border-radius: 24px; padding: 11px 17px; text-decoration: none; font-weight: 700; font-size: 14px; }
-    .contact-details a:hover { background: var(--rose-light); }
-    footer { padding: 30px 0; background: #46383b; color: #f8edef; }
-    footer .foot { display: flex; justify-content: space-between; gap: 20px; align-items: center; flex-wrap: wrap; }
-    footer small { color: #e2cfd2; }
-    @media (max-width: 760px) {
-      .nav { padding: 12px 0; align-items: flex-start; flex-direction: column; }
-      nav { gap: 15px; flex-wrap: wrap; }
-      .hero { padding: 58px 0; }
-      .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 30px; }
-      .hero-art { min-height: 240px; }
-      .services { grid-template-columns: 1fr; }
-      section { padding: 58px 0; }
-      .ticks { grid-template-columns: 1fr; }
-    }
+    :root{--ink:#282525;--muted:#716a68;--rose:#a9787d;--rose-dark:#855b60;--blush:#eadbd8;--cream:#f8f5f1;--white:#fff;--line:#e8e0dc}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.7;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+    .topline{height:5px;background:var(--rose)}header{background:rgba(255,255,255,.96);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;font-size:22px;letter-spacing:1.5px;line-height:1.2}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:3px;color:var(--rose-dark);margin-top:6px}.navlinks{display:flex;gap:27px;align-items:center;font-size:13px;color:#514b49}.navlinks a:hover{color:var(--rose-dark)}.nav-cta{padding:11px 18px;border:1px solid var(--rose);color:var(--rose-dark)}
+    .hero{background:var(--cream);padding:78px 0 82px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--rose-dark);font-weight:bold}.hero h1{font:normal clamp(42px,5.2vw,68px)/1.12 Georgia,serif;margin:20px 0}.hero h1 em{color:var(--rose-dark);font-weight:normal}.hero p{max-width:560px;color:var(--muted);font-size:16px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:14px 23px;background:var(--rose-dark);color:white;font-size:13px;letter-spacing:.5px}.btn.outline{background:transparent;color:var(--rose-dark);border:1px solid var(--rose)}.hero-photo{height:470px;position:relative;background:#171616;overflow:hidden}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(100%)}.photo-caption{position:absolute;bottom:0;left:0;right:0;padding:20px 24px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font:22px Georgia,serif;letter-spacing:2px}
+    section{padding:86px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 48px}.section-head h2{font:normal clamp(32px,4vw,45px)/1.2 Georgia,serif;margin:12px 0 16px}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.about-mark{background:var(--blush);padding:42px 35px;min-height:290px;display:flex;align-items:center;justify-content:center;text-align:center}.about-mark span{font:34px/1.25 Georgia,serif;color:var(--rose-dark)}.about-copy h2{font:normal 38px Georgia,serif;margin:0 0 20px}.about-copy p{color:var(--muted)}.about-copy .lead{font-size:18px;color:var(--ink)}
+    .founder{background:var(--cream)}.founder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}.founder-photo{height:510px;background:#171616;overflow:hidden}.founder-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:grayscale(100%)}.founder-copy h2{font:normal clamp(34px,4vw,46px)/1.2 Georgia,serif;margin:13px 0}.founder-copy h3{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--rose-dark);font-weight:normal}.founder-copy p{color:var(--muted)}.credentials{display:flex;flex-wrap:wrap;gap:9px;margin-top:23px}.credentials span{border:1px solid #d8c5c2;padding:8px 12px;font-size:11px;color:#69595a;background:#fff}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:29px 26px;border:1px solid var(--line);min-height:190px;background:#fff}.service .num{font:24px Georgia,serif;color:var(--rose)}.service h3{font:normal 22px Georgia,serif;margin:13px 0 8px}.service p{font-size:13px;color:var(--muted);margin:0}.approach{background:#302b2b;color:#fff}.approach .section-head p{color:#d1c7c4}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.step{border-top:1px solid #80696b;padding-top:22px}.step b{font:30px Georgia,serif;color:#d6b6b6}.step h3{font:normal 23px Georgia,serif;margin:12px 0}.step p{font-size:14px;color:#d1c7c4}
+    .cta{background:var(--blush);text-align:center;padding:78px 0}.cta h2{font:normal clamp(34px,4vw,48px) Georgia,serif;margin:12px 0}.cta p{color:#625958;max-width:600px;margin:0 auto}.cta .actions{justify-content:center}.contact-details{margin-top:25px;font-size:14px;color:#514747}.contact-details a{color:var(--rose-dark);text-decoration:underline;text-underline-offset:3px}.social{margin-left:18px}
+    footer{background:#252121;color:#d8ceca;padding:27px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-brand{font-family:Georgia,serif;letter-spacing:1px;color:#fff}
+    @media(max-width:800px){.nav{padding:17px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:14px;flex-wrap:wrap}.hero{padding:52px 0}.hero-grid,.about-grid,.founder-grid{grid-template-columns:1fr;gap:32px}.hero-photo{height:420px;max-width:520px}.about-mark{min-height:180px}.founder-photo{height:440px;max-width:520px}.services-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr;gap:22px}section{padding:65px 0}}
+    @media(max-width:520px){.navlinks{font-size:12px;gap:12px}.nav-cta{padding:7px 10px}.hero-photo{height:340px}.services-grid{grid-template-columns:1fr}.founder-photo{height:390px}.hero h1{font-size:43px}.contact-details .social{display:block;margin:8px 0 0}}
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Clarity Accounting home">
-        <span class="mark">C</span>
-        <span><strong>Clarity Accounting</strong><small>& Business Solutions</small></span>
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div class="topline"></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home">CLARITY <span style="color:#a9787d">ACCOUNTING</span><small>& BUSINESS SOLUTIONS</small></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#founder">Our Founder</a><a href="#services">Services</a><a href="#approach">Our Approach</a><a class="nav-cta" href="#contact">Get in touch</a>
+    </nav>
+  </div></header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow">Online support across South Africa</div>
-          <h1>Bringing <em>clarity</em> to your business.</h1>
-          <p>Practical accounting and business administration support to help small businesses stay organised, informed and focused on what matters most: growing their business.</p>
-          <a class="button" href="#services">Explore our services</a>
-          <a class="button outline" href="#contact" style="margin-left:8px">Get in touch</a>
-        </div>
-        <div class="hero-art">
-          <div><b>Clarity</b><span>Accounting & Business Solutions</span></div>
-        </div>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Clarity in every number</div>
+        <h1>Focused on your finances. <em>Dedicated to your success.</em></h1>
+        <p>Practical bookkeeping, payroll and business administration support to help you understand your numbers and focus on running your business.</p>
+        <div class="actions"><a class="btn" href="#contact">Work with us</a><a class="btn outline" href="#services">Explore our services</a></div>
       </div>
-    </section>
+      <div class="hero-photo"><img src="michelle-botes.jpg" alt="Portrait of Michelle Botes, founder of Clarity Accounting"><div class="photo-caption">Clarity Accounting & Business Solutions</div></div>
+    </div></section>
 
-    <section id="services">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">How we can help</div>
-          <h2>Business support, made simpler.</h2>
-          <p>Reliable support with the everyday financial and administrative tasks that keep your business moving.</p>
-        </div>
-        <div class="services">
-          <article class="service"><div class="num">01</div><h3>Bookkeeping</h3><p>Organised financial records and day-to-day bookkeeping support.</p></article>
-          <article class="service"><div class="num">02</div><h3>Payroll</h3><p>Payroll administration support to help keep your employee records and pay processes organised.</p></article>
-          <article class="service"><div class="num">03</div><h3>Invoicing</h3><p>Assistance with customer and supplier invoices and payment allocations.</p></article>
-          <article class="service"><div class="num">04</div><h3>Reconciliations</h3><p>Bank, supplier and customer reconciliations to help identify outstanding items.</p></article>
-          <article class="service"><div class="num">05</div><h3>VAT & PAYE Administration</h3><p>VAT201 and EMP201 submission assistance, VAT registration and PAYE registration.</p></article>
-          <article class="service"><div class="num">06</div><h3>Business Administration</h3><p>Practical administrative support to help your business stay on top of its processes.</p></article>
-          <article class="service"><div class="num">07</div><h3>Registered Representative</h3><p>Assistance with Registered Representative registration processes.</p></article>
-        </div>
+    <section id="about"><div class="wrap about-grid">
+      <div class="about-mark"><span>Bringing clarity<br>to your business.</span></div>
+      <div class="about-copy"><div class="eyebrow">Our story</div><h2>Built on a passion for helping businesses grow.</h2>
+        <p class="lead">Clarity Accounting & Business Solutions was born from a dream of building something of my own while making a meaningful difference in the lives of business owners.</p>
+        <p>Starting from scratch is never easy, but I have always dreamed of opening my own business and creating an opportunity to help others grow and succeed. Clarity Accounting is more than just a business to me – it represents my passion for accounting, my dedication to helping others and my belief that every business deserves reliable financial support.</p>
+        <p>My goal is simple: to give business owners peace of mind and clarity when it comes to their finances, so they can spend less time worrying about their books and more time focusing on growing their businesses.</p>
       </div>
-    </section>
+    </div></section>
 
-    <section class="about" id="about">
-      <div class="wrap about-grid">
-        <div class="about-card">
-          <div class="quote">“Clear records. Confident decisions.”</div>
-          <p style="margin-bottom:0">A thoughtful, organised approach to your business administration.</p>
-        </div>
-        <div>
-          <div class="eyebrow">A little about us</div>
-          <h2>More clarity. Less admin stress.</h2>
-          <p>Clarity Accounting & Business Solutions supports small businesses and entrepreneurs throughout South Africa with online accounting administration and business support.</p>
-          <p>We believe that organised records and dependable administration create a stronger foundation for running a business.</p>
-          <ul class="ticks">
-            <li>Online service across South Africa</li>
-            <li>Small-business focused</li>
-            <li>Practical, organised support</li>
-            <li>Xero-focused bookkeeping</li>
-          </ul>
-        </div>
+    <section class="founder" id="founder"><div class="wrap founder-grid">
+      <div class="founder-photo"><img src="michelle-botes.jpg" alt="Michelle Botes"></div>
+      <div class="founder-copy"><div class="eyebrow">The person behind the service</div><h2>Meet Michelle Botes.</h2><h3>Founder | Bookkeeping & Business Support</h3>
+        <p>I have over five years of experience in the bookkeeping industry and hold an NQF Level 5 Diploma in Financial Accounting.</p>
+        <p>I also hold a Certified QuickBooks ProAdvisor certificate, together with a Xero certificate, reflecting my commitment to developing my knowledge and skills in accounting software and bookkeeping.</p>
+        <p>I believe in continuous learning, attention to detail and providing every client with professional, reliable and personal service. At Clarity Accounting, you're not just another account. I want to build relationships based on trust, transparency and reliability.</p>
+        <div class="credentials"><span>NQF Level 5 Diploma</span><span>QuickBooks ProAdvisor</span><span>Xero Certified</span><span>5+ Years' Experience</span></div>
       </div>
-    </section>
+    </div></section>
 
-    <section class="cta" id="contact">
-      <div class="wrap">
-        <div class="eyebrow">Let's talk</div>
-        <h2>Ready for a little more clarity?</h2>
-        <p>Have a question about our services? Send us an email or visit our Facebook page. We'd be happy to hear from you.</p>
-        <div class="contact-details">
-          <a class="button" href="mailto:michellebotes29@gmail.com">✉ Email us</a>
-          <a class="button outline" href="https://www.facebook.com/profile.php?id=61593867157184" target="_blank" rel="noopener noreferrer">Visit us on Facebook</a>
-        </div>
+    <section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">How we can help</div><h2>Support for the day-to-day running of your business.</h2><p>Reliable financial and administrative support, delivered online to businesses throughout South Africa.</p></div>
+      <div class="services-grid">
+        <article class="service"><div class="num">01</div><h3>Bookkeeping</h3><p>Organised financial records and ongoing bookkeeping support.</p></article>
+        <article class="service"><div class="num">02</div><h3>Payroll</h3><p>Payroll administration and support with employee pay information.</p></article>
+        <article class="service"><div class="num">03</div><h3>Invoicing</h3><p>Assistance with customer invoices and supplier invoice processing.</p></article>
+        <article class="service"><div class="num">04</div><h3>Reconciliations</h3><p>Bank, supplier and customer account reconciliations.</p></article>
+        <article class="service"><div class="num">05</div><h3>VAT & PAYE Submissions</h3><p>VAT201 and EMP201 submission assistance, plus VAT and PAYE registrations.</p></article>
+        <article class="service"><div class="num">06</div><h3>Business Administration</h3><p>Registered Representative applications and general business administration support.</p></article>
       </div>
-    </section>
+    </div></section>
+
+    <section class="approach" id="approach"><div class="wrap"><div class="section-head"><div class="eyebrow">Our approach</div><h2>Connected by one clear financial picture.</h2><p>Good financial support should feel organised, understandable and dependable.</p></div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3>Understand your business</h3><p>We start by understanding your business needs and the support you are looking for.</p></div>
+        <div class="step"><b>02</b><h3>Keep the details in order</h3><p>We help keep your bookkeeping and administration organised, with attention to the details.</p></div>
+        <div class="step"><b>03</b><h3>Bring you clarity</h3><p>Our aim is to give you clearer information and greater peace of mind as you run your business.</p></div>
+      </div>
+    </div></section>
+
+    <section class="cta" id="contact"><div class="wrap"><div class="eyebrow">Let's work together</div><h2>Your business deserves clarity.</h2><p>Whether you need ongoing bookkeeping support or help getting your financial administration organised, I would love to hear from you.</p>
+      <div class="actions"><a class="btn" href="mailto:michellebotes29@gmail.com">Email us</a></div>
+      <div class="contact-details"><a href="mailto:michellebotes29@gmail.com">michellebotes29@gmail.com</a><a class="social" href="https://www.facebook.com/profile.php?id=61593867157184" target="_blank" rel="noopener noreferrer">Visit our Facebook page</a></div>
+    </div></section>
   </main>
-
-  <footer>
-    <div class="wrap foot">
-      <div><strong>Clarity Accounting & Business Solutions</strong><br><small>Bringing clarity to your business.</small></div>
-      <small>Online services across South Africa · © <span id="year"></span> Clarity Accounting</small>
-    </div>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <footer><div class="wrap footer-inner"><span class="footer-brand">CLARITY ACCOUNTING & BUSINESS SOLUTIONS</span><span>Online support throughout South Africa</span><span>© <span id="year"></span> Clarity Accounting</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
