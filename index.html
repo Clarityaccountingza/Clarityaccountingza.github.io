@@ -17,6 +17,18 @@
     footer{background:#252121;color:#d8ceca;padding:27px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-brand{font-family:Georgia,serif;letter-spacing:1px;color:#fff}
     @media(max-width:800px){.nav{padding:17px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:14px;flex-wrap:wrap}.hero{padding:52px 0}.hero-grid,.about-grid,.founder-grid{grid-template-columns:1fr;gap:32px}.hero-note{min-height:230px;padding:34px}.about-mark{min-height:180px}.founder-photo{height:440px;max-width:520px}.services-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr;gap:22px}section{padding:65px 0}}
     @media(max-width:520px){.navlinks{font-size:12px;gap:12px}.nav-cta{padding:7px 10px}.hero-photo{height:340px}.services-grid{grid-template-columns:1fr}.founder-photo{height:390px}.hero h1{font-size:43px}.contact-details .social{display:block;margin:8px 0 0}}
+
+    .pricing-intro{max-width:720px;color:var(--muted);margin:0 auto 34px;text-align:center}
+    .pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:920px;margin:0 auto}
+    .price-card{border:1px solid var(--line);background:#fff;padding:24px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .price-card h3{font:normal 19px Georgia,serif;margin:0 0 5px}
+    .price-card p{font-size:13px;color:var(--muted);margin:0}
+    .price{font:normal 24px Georgia,serif;color:var(--rose-dark);white-space:nowrap}
+    .price small{display:block;font:11px Arial,sans-serif;color:var(--muted);text-align:right}
+    .pricing-note{max-width:920px;margin:28px auto 0;padding:22px 25px;background:var(--cream);color:var(--muted);font-size:13px}
+    .pricing-action{text-align:center;margin-top:28px}
+    @media(max-width:650px){.pricing-grid{grid-template-columns:1fr}.price-card{padding:20px}.price{font-size:21px}}
+
   </style>
 </head>
 <body>
@@ -24,7 +36,7 @@
   <header><div class="wrap nav">
     <a class="brand" href="#home">CLARITY <span style="color:#a9787d">ACCOUNTING</span><small>& BUSINESS SOLUTIONS</small></a>
     <nav class="navlinks" aria-label="Main navigation">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#team">Meet the Team</a><a href="#services">Services</a><a href="#approach">Our Approach</a><a class="nav-cta" href="#contact">Get in touch</a>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#team">Meet the Team</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#approach">Our Approach</a><a class="nav-cta" href="#contact">Get in touch</a>
     </nav>
   </div></header>
 
@@ -66,6 +78,28 @@
         <article class="service"><div class="num">05</div><h3>VAT & PAYE Submissions</h3><p>VAT201 and EMP201 submission assistance, plus VAT and PAYE registrations.</p></article>
         <article class="service"><div class="num">06</div><h3>Business Administration</h3><p>Registered Representative applications and general business administration support.</p></article>
       </div>
+    </div></section>
+
+
+    <section id="pricing"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Clear and transparent</div><h2>Our Pricing</h2>
+        <p class="pricing-intro">Straightforward introductory pricing for small businesses. Choose the support you need, with fees clearly set out in South African rand.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card"><div><h3>Bookkeeping</h3><p>Up to 50 transactions per month</p></div><div class="price">R1,500<small>per month</small></div></article>
+        <article class="price-card"><div><h3>Bookkeeping</h3><p>51–100 transactions per month</p></div><div class="price">R2,200<small>per month</small></div></article>
+        <article class="price-card"><div><h3>Bookkeeping</h3><p>101–150 transactions per month</p></div><div class="price">R2,950<small>per month</small></div></article>
+        <article class="price-card"><div><h3>Payroll Administration</h3><p>Up to 3 employees</p></div><div class="price">R650<small>per month</small></div></article>
+        <article class="price-card"><div><h3>Additional Payroll Employees</h3><p>Per additional employee</p></div><div class="price">R100<small>per employee / month</small></div></article>
+        <article class="price-card"><div><h3>VAT201 Submission</h3><p>Per return</p></div><div class="price">R950<small>per return</small></div></article>
+        <article class="price-card"><div><h3>EMP201 Submission</h3><p>Submission only</p></div><div class="price">R450<small>per month</small></div></article>
+        <article class="price-card"><div><h3>VAT Registration</h3><p>Once-off registration service</p></div><div class="price">R1,500<small>once-off</small></div></article>
+        <article class="price-card"><div><h3>PAYE Registration</h3><p>Once-off registration service</p></div><div class="price">R1,000<small>once-off</small></div></article>
+        <article class="price-card"><div><h3>Registered Representative Application</h3><p>Application assistance</p></div><div class="price">R850<small>once-off</small></div></article>
+        <article class="price-card"><div><h3>Additional Invoicing & Administration</h3><p>For work outside an agreed package</p></div><div class="price">R350<small>per hour</small></div></article>
+      </div>
+      <div class="pricing-note"><strong>Please note:</strong> Bank, customer and supplier reconciliations are included in the relevant bookkeeping package, within the agreed transaction volume and scope. More complex or additional work will be quoted separately. Payroll pricing assumes complete and accurate employee information is supplied. Prices are in South African rand (ZAR). VAT, if applicable, is additional.</div>
+      <div class="pricing-action"><a class="btn" href="mailto:michellebotes29@gmail.com?subject=Clarity%20Accounting%20-%20Request%20a%20Quote">Request a Quote</a></div>
     </div></section>
 
     <section class="approach" id="approach"><div class="wrap"><div class="section-head"><div class="eyebrow">Our approach</div><h2>Connected by one clear financial picture.</h2><p>Good financial support should feel organised, understandable and dependable.</p></div>
