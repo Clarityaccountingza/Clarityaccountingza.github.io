@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clarity Accounting & Business Solutions provides online bookkeeping, payroll, invoicing, reconciliations and business administration services across South Africa.">
+  <title>Clarity Accounting & Business Solutions</title>
+  <style>
+    :root {
+      --rose: #b87983;
+      --rose-dark: #8f5963;
+      --rose-light: #f7edef;
+      --cream: #fffaf8;
+      --ink: #403638;
+      --muted: #75696b;
+      --line: #eadadd;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1100px, 92%); margin: auto; }
+    header {
+      background: rgba(255,250,248,.96);
+      border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 5;
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .mark {
+      width: 46px; height: 46px; border: 1px solid var(--rose);
+      border-radius: 50%; display: grid; place-items: center;
+      color: var(--rose-dark); font-family: Georgia, serif; font-size: 22px;
+      background: var(--rose-light);
+    }
+    .brand strong { display: block; font-family: Georgia, serif; font-size: 18px; line-height: 1.2; }
+    .brand small { color: var(--muted); letter-spacing: 1.4px; font-size: 9px; text-transform: uppercase; }
+    nav { display: flex; gap: 24px; align-items: center; }
+    nav a { text-decoration: none; color: var(--muted); font-size: 14px; }
+    nav a:hover { color: var(--rose-dark); }
+    .button {
+      display: inline-block; background: var(--rose-dark); color: white;
+      padding: 12px 21px; border-radius: 28px; text-decoration: none;
+      font-weight: 700; font-size: 14px; border: 1px solid var(--rose-dark);
+    }
+    .button:hover { background: #754650; }
+    .button.outline { background: transparent; color: var(--rose-dark); }
+    .hero { padding: 92px 0 86px; background: linear-gradient(120deg, #f8edef, #fffaf8 70%); }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 55px; align-items: center; }
+    .eyebrow { color: var(--rose-dark); text-transform: uppercase; letter-spacing: 2.5px; font-size: 11px; font-weight: 700; }
+    h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; line-height: 1.18; }
+    h1 { font-size: clamp(38px, 5vw, 62px); margin: 16px 0 20px; }
+    h1 em { color: var(--rose-dark); font-style: normal; }
+    .hero p { max-width: 580px; color: var(--muted); font-size: 17px; margin-bottom: 28px; }
+    .hero-art {
+      min-height: 320px; border: 1px solid #e7cfd3; border-radius: 48% 48% 12px 12px;
+      background: radial-gradient(circle at 50% 35%, #fff 0 18%, transparent 19%),
+                  linear-gradient(145deg, #e9cbd0, #f8edef 55%, #d7aeb5);
+      display: grid; place-items: center; padding: 25px; text-align: center;
+      box-shadow: 0 18px 45px rgba(143,89,99,.10);
+    }
+    .hero-art div { border: 1px solid rgba(143,89,99,.55); padding: 28px 20px; color: #754650; width: 82%; background: rgba(255,250,248,.55); }
+    .hero-art b { display: block; font: 34px Georgia, serif; }
+    .hero-art span { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; }
+    section { padding: 78px 0; }
+    .section-head { max-width: 650px; margin: 0 auto 38px; text-align: center; }
+    .section-head h2 { font-size: clamp(30px, 4vw, 42px); margin: 10px 0 12px; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service {
+      padding: 25px; background: white; border: 1px solid var(--line);
+      border-radius: 12px; min-height: 185px;
+    }
+    .service .num { color: var(--rose); font: 24px Georgia, serif; }
+    .service h3 { font-size: 22px; margin: 9px 0; }
+    .service p { color: var(--muted); font-size: 14px; margin: 0; }
+    .about { background: var(--rose-light); }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: center; }
+    .about-card { background: white; border: 1px solid var(--line); padding: 35px; border-radius: 14px; }
+    .about-card .quote { font: 30px Georgia, serif; color: var(--rose-dark); }
+    .about h2 { font-size: 40px; margin: 10px 0 18px; }
+    .about p { color: var(--muted); }
+    .ticks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; padding: 0; list-style: none; }
+    .ticks li::before { content: "✓"; color: var(--rose-dark); font-weight: bold; margin-right: 9px; }
+    .cta { text-align: center; background: #f2e2e5; }
+    .cta h2 { font-size: 42px; margin: 10px 0; }
+    .cta p { color: var(--muted); max-width: 620px; margin: 0 auto 25px; }
+    .contact-details { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; margin: 26px auto; }
+    .contact-details a { display: inline-block; color: var(--rose-dark); background: white; border: 1px solid var(--line); border-radius: 24px; padding: 11px 17px; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .contact-details a:hover { background: var(--rose-light); }
+    footer { padding: 30px 0; background: #46383b; color: #f8edef; }
+    footer .foot { display: flex; justify-content: space-between; gap: 20px; align-items: center; flex-wrap: wrap; }
+    footer small { color: #e2cfd2; }
+    @media (max-width: 760px) {
+      .nav { padding: 12px 0; align-items: flex-start; flex-direction: column; }
+      nav { gap: 15px; flex-wrap: wrap; }
+      .hero { padding: 58px 0; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-art { min-height: 240px; }
+      .services { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+      .ticks { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Clarity Accounting home">
+        <span class="mark">C</span>
+        <span><strong>Clarity Accounting</strong><small>& Business Solutions</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Online support across South Africa</div>
+          <h1>Bringing <em>clarity</em> to your business.</h1>
+          <p>Practical accounting and business administration support to help small businesses stay organised, informed and focused on what matters most: growing their business.</p>
+          <a class="button" href="#services">Explore our services</a>
+          <a class="button outline" href="#contact" style="margin-left:8px">Get in touch</a>
+        </div>
+        <div class="hero-art">
+          <div><b>Clarity</b><span>Accounting & Business Solutions</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">How we can help</div>
+          <h2>Business support, made simpler.</h2>
+          <p>Reliable support with the everyday financial and administrative tasks that keep your business moving.</p>
+        </div>
+        <div class="services">
+          <article class="service"><div class="num">01</div><h3>Bookkeeping</h3><p>Organised financial records and day-to-day bookkeeping support.</p></article>
+          <article class="service"><div class="num">02</div><h3>Payroll</h3><p>Payroll administration support to help keep your employee records and pay processes organised.</p></article>
+          <article class="service"><div class="num">03</div><h3>Invoicing</h3><p>Assistance with customer and supplier invoices and payment allocations.</p></article>
+          <article class="service"><div class="num">04</div><h3>Reconciliations</h3><p>Bank, supplier and customer reconciliations to help identify outstanding items.</p></article>
+          <article class="service"><div class="num">05</div><h3>VAT & PAYE Administration</h3><p>VAT201 and EMP201 submission assistance, VAT registration and PAYE registration.</p></article>
+          <article class="service"><div class="num">06</div><h3>Business Administration</h3><p>Practical administrative support to help your business stay on top of its processes.</p></article>
+          <article class="service"><div class="num">07</div><h3>Registered Representative</h3><p>Assistance with Registered Representative registration processes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-card">
+          <div class="quote">“Clear records. Confident decisions.”</div>
+          <p style="margin-bottom:0">A thoughtful, organised approach to your business administration.</p>
+        </div>
+        <div>
+          <div class="eyebrow">A little about us</div>
+          <h2>More clarity. Less admin stress.</h2>
+          <p>Clarity Accounting & Business Solutions supports small businesses and entrepreneurs throughout South Africa with online accounting administration and business support.</p>
+          <p>We believe that organised records and dependable administration create a stronger foundation for running a business.</p>
+          <ul class="ticks">
+            <li>Online service across South Africa</li>
+            <li>Small-business focused</li>
+            <li>Practical, organised support</li>
+            <li>Xero-focused bookkeeping</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Let's talk</div>
+        <h2>Ready for a little more clarity?</h2>
+        <p>Have a question about our services? Send us an email. We'd be happy to hear from you.</p>
+        <div class="contact-details">
+          <a class="button" href="mailto:michellebotes29@gmail.com">✉ Email us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><strong>Clarity Accounting & Business Solutions</strong><br><small>Bringing clarity to your business.</small></div>
+      <small>Online services across South Africa · © <span id="year"></span> Clarity Accounting</small>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
