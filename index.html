@@ -92,6 +92,9 @@
     .cta { text-align: center; background: #f2e2e5; }
     .cta h2 { font-size: 42px; margin: 10px 0; }
     .cta p { color: var(--muted); max-width: 620px; margin: 0 auto 25px; }
+    .contact-details { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; margin: 26px auto; }
+    .contact-details a { display: inline-block; color: var(--rose-dark); background: white; border: 1px solid var(--line); border-radius: 24px; padding: 11px 17px; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .contact-details a:hover { background: var(--rose-light); }
     footer { padding: 30px 0; background: #46383b; color: #f8edef; }
     footer .foot { display: flex; justify-content: space-between; gap: 20px; align-items: center; flex-wrap: wrap; }
     footer small { color: #e2cfd2; }
@@ -182,9 +185,13 @@
       <div class="wrap">
         <div class="eyebrow">Let's talk</div>
         <h2>Ready for a little more clarity?</h2>
-        <p>Have a question about our services? Visit our Facebook Page and send us a message. We'd be happy to hear from you.</p>
-        <!-- Replace the # below with your exact Facebook Page URL when ready. -->
-        <a class="button" href="#" onclick="alert('Please add your Facebook Page URL to this button before publishing.'); return false;">Message us on Facebook</a>
+        <p>Have a question about our services? Get in touch by email, phone or Facebook. We'd be happy to hear from you.</p>
+        <div class="contact-details">
+          <a href="mailto:michellebotes29@gmail.com">✉ michellebotes29@gmail.com</a>
+          <a href="tel:+27636979808">☎ 063 697 9808</a>
+          <a href="https://wa.me/27636979808" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+        <a class="button" href="https://www.facebook.com/profile.php?id=61593867157184" target="_blank" rel="noopener">Visit us on Facebook</a>
       </div>
     </section>
   </main>
